@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', function () {
         storeBtn.addEventListener('click', function (e) {
             e.preventDefault();
             // استبدل هذا الرابط برابط التطبيق الفعلي على Google Play
-            const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.bricouli.app';
+            const playStoreUrl = 'https://github.com/samisami-bot/Bricouli.app/releases/latest/download/Bricouli.apk';
             
             // فتح الرابط في نافذة جديدة
             window.open(playStoreUrl, '_blank');
