@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مركز المساعدة - بريكولي Bricouli. ابحث عن إجابات لأسئلتك حول التطبيق، الحساب، الدفع، والفنيين، واطلع على سياسة الخصوصية وشروط الاستخدام.">
+    <meta name="keywords" content="مركز المساعدة, بريكولي, Bricouli, دعم فني, أسئلة شائعة, سياسة الخصوصية, شروط الاستخدام">
+    <title>مركز المساعدة | بريكولي Bricouli</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== شريط التنقل ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-tools"></i> بريكولي<span>.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#services">الخدمات</a></li>
+                <li><a href="index.html#how">كيف يعمل</a></li>
+                <li><a href="index.html#testimonials">آراء العملاء</a></li>
+                <li><a href="help.html" style="color: var(--primary);">مركز المساعدة</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== قسم البطل لمركز المساعدة ========== -->
+    <header class="help-hero">
+        <div class="container">
+            <div class="help-hero-content">
+                <span class="hero-badge"><i class="fas fa-headset"></i> الدعم والتوجيه</span>
+                <h1>كيف يمكننا <span>مساعدتك</span> اليوم؟</h1>
+                <p>ابحث عن إجابات لأسئلتك الشائعة، أو راجع الشروط والأحكام وسياسات الاستخدام الخاصة بتطبيق بريكولي.</p>
+<!--                 <div class="help-search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="helpSearchInput" placeholder="ابحث عن سؤال، خدمة، أو سياسة...">
+                </div> -->
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== قسم التبويبات الرئيسي ========== -->
+    <section class="help-section">
+        <div class="container">
+            <!-- أزرار التنقل بين الأقسام -->
+            <div class="help-tabs">
+                <button class="help-tab-btn active" data-tab="faq">
+                    <i class="fas fa-question-circle"></i> الأسئلة الشائعة
+                </button>
+                <button class="help-tab-btn" data-tab="privacy">
+                    <i class="fas fa-user-shield"></i> سياسة الخصوصية
+                </button>
+                <button class="help-tab-btn" data-tab="terms">
+                    <i class="fas fa-file-contract"></i> شروط الاستخدام
+                </button>
+            </div>
+
+            <!-- محتوى التبويبات -->
+            <div class="help-tab-content">
+                
+                <!-- تبويب الأسئلة الشائعة -->
+                <div class="tab-pane active" id="faq">
+                    <div class="section-title">
+                        <h2>الأسئلة الشائعة</h2>
+                        <p>إليك إجابات لأكثر الأسئلة تكراراً حول استخدام تطبيق بريكولي للحرفيين والعملاء.</p>
+                    </div>
+
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span><i class="fas fa-mobile-alt"></i> ما هو تطبيق بريكولي وكيف يعمل؟</span>
+                                <i class="fas fa-chevron-down icon-arrow"></i>
+                            </button>
+                            <div class="accordion-body">
+                                <p>بريكولي هو منصة تجمع بين العملاء الباحثين عن خدمات الصيانة المنزلية والفنيين والحرفيين المهرة. يمكنك عبر التطبيق اختيار الخدمة المطلوبة، اختيار الفني المناسب بناءً على التقييمات، وتحديد موعد الخدمة بكل سهولة.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span><i class="fas fa-user-check"></i> كيف يتم التأكد من موثوقية وكفاءة الفنيين؟</span>
+                                <i class="fas fa-chevron-down icon-arrow"></i>
+                            </button>
+                            <div class="accordion-body">
+                                <p>تخضع جميع طلبات الفنيين المتقدمين للتحقق المباشر من الهوية، كما نطلع على خبراتهم السابقة وتقييمات العملاء باستمرار لضمان أعلى معايير الجودة والأمان.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span><i class="fas fa-wallet"></i> ما هي طرق الدفع المتاحة في التطبيق؟</span>
+                                <i class="fas fa-chevron-down icon-arrow"></i>
+                            </button>
+                            <div class="accordion-body">
+                                <p>يدعم بريكولي الدفع نقداً عند إنهاء الفني للعمل، بالإضافة إلى خيارات الدفع الإلكتروني المباشر داخل التطبيق فور توفرها بكل أمان.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span><i class="fas fa-briefcase"></i> كيف يمكنني الانضمام كفني أو حرفي في بريكولي؟</span>
+                                <i class="fas fa-chevron-down icon-arrow"></i>
+                            </button>
+                            <div class="accordion-body">
+                                <p>يمكنك تحميل التطبيق واختيار التسجيل كـ "فني/حرفي"، واكمال بياناتك الشخصية وتخصصك. سيقوم فريقنا بمراجعة ملفك وتفعيله في أقرب وقت لتبدأ باستقبال الطلبات.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span><i class="fas fa-undo"></i> ماذا أفعل إذا لم تكن الخدمة مرضية؟</span>
+                                <i class="fas fa-chevron-down icon-arrow"></i>
+                            </button>
+                            <div class="accordion-body">
+                                <p>رضاكم هو أولويتنا. في حال عدم رضالك عن الخدمة المقدمة، يمكنك التواصل فوراً مع فريق الدعم عبر قسم الاتصال للتطبيق أو مراسلتنا لإعادة التقييم أو حل المشكلة بشكل فوري.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تبويب سياسة الخصوصية -->
+                <div class="tab-pane" id="privacy">
+                    <div class="legal-card">
+                        <div class="section-title">
+                            <h2>سياسة الخصوصية</h2>
+                            <p>تاريخ آخر تحديث: ديسمبر 2026</p>
+                        </div>
+                        <div class="legal-body">
+                            <h3>1. جمع المعلومات</h3>
+                            <p>نقوم بجمع البيانات الشخصية التي تزودنا بها عند إنشاء الحساب مثل: الاسم الكامل، رقم الهاتف، العنوان، والبريد الإلكتروني، وذلك بهدف تقديم خدمات الصيانة وإيصال الفنيين لموقعك بدقة.</p>
+
+                            <h3>2. استخدام البيانات</h3>
+                            <p>تُستخدم البيانات الخاصة بك للأغراض التالية:</p>
+                            <ul>
+                                <li>تسهيل عملية طلب وتوصيل خدمات الصيانة.</li>
+                                <li>التواصل معك حول حالة الطلبات والتحديثات.</li>
+                                <li>تحسين أداء تطبيق بريكولي وتجربة المستخدم.</li>
+                            </ul>
+
+                            <h3>3. حماية البيانات والأمان</h3>
+                            <p>نحن نلتزم بحماية بياناتك الشخصية باستخدام أحدث تقنيات التشفير والأمان لمنع أي وصول غير مصرح به أو تسريب للمعلومات.</p>
+
+                            <h3>4. مشاركة المعلومات مع أطراف ثالثة</h3>
+                            <p>لا نقوم ببيع أو تأجير بياناتك الشخصية لأي جهة. يتم مشاركة التفاصيل الضرورية فقط (مثل العنوان ورقم الهاتف) مع الفني المكلف بالتنفيذ للوصول إليك وتقديم الخدمة المطلوبة.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تبويب شروط الاستخدام -->
+                <div class="tab-pane" id="terms">
+                    <div class="legal-card">
+                        <div class="section-title">
+                            <h2>شروط الاستخدام</h2>
+                            <p>تاريخ آخر تحديث: ديسمبر 2026</p>
+                        </div>
+                        <div class="legal-body">
+                            <h3>1. قبول الشروط</h3>
+                            <p>باستخدامك لتطبيق وموقع بريكولي Bricouli، فإنك توافق التام على الالتزام بكافة الشروط والأحكام الواردة في هذه الصفحة.</p>
+
+                            <h3>2. حساب المستخدم</h3>
+                            <p>يتوجب عليك الحفاظ على سرية معلومات حسابك وكلمة المرور، وتتحمل المسؤولية كاملة عن كافة الأنشطة التي تتم من خلال حسابك الشخصي.</p>
+
+                            <h3>3. التزامات العملاء والفنيين</h3>
+                            <p>التزام الطرفين بالاحترام المتبادل، والدقة في المواعيد، وتوفير معلومات صحيحة ودقيقة بخصوص الأعطال أو الخدمات المطلوب تنفيذها.</p>
+
+                            <h3>4. إلغاء الطلبات والتعديل</h3>
+                            <p>يحق للعميل إلغاء الطلب قبل توجه الفني إلى الموقع بدون أي رسوم إضافية، وفقاً لسياسة الإلغاء المحددة داخل التطبيق.</p>
+
+                            <h3>5. حدود المسؤولية</h3>
+                            <p>يسعى بريكولي لتقديم أفضل مستوى من الخدمة والربط السلس بين العميل والفني، ولكن التطبيق غير مسؤول عن الأضرار الناتجة عن سوء الاستخدام المباشر بين الطرفين دون الإبلاغ عنها عبر الدعم الفني المنظم.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== تذييل الصفحة ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-tools"></i> بريكولي<span>.</span></h3>
+                    <p>منصتك الأولى للوصول إلى أفضل الحرفيين والفنيين المعتمدين في منطقتك بكل سهولة وأمان.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html#home">الرئيسية</a></li>
+                        <li><a href="index.html#services">الخدمات</a></li>
+                        <li><a href="index.html#how">كيف يعمل</a></li>
+                        <li><a href="help.html">مركز المساعدة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>الدعم والقانونية</h4>
+                    <ul>
+                        <li><a href="help.html#faq">الأسئلة الشائعة</a></li>
+                        <li><a href="help.html#privacy">سياسة الخصوصية</a></li>
+                        <li><a href="help.html#terms">شروط الاستخدام</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column contact-info">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@bricouli.com</li>
+                        <li><i class="fas fa-phone-alt"></i> +213 550 00 00 00</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الجزائر العاصمة، الجزائر</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2026 لـ <span>بريكولي Bricouli</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
